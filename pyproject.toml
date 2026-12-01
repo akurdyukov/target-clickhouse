@@ -38,7 +38,7 @@ packaging = ">=24.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = ">=7.4.3"
-tox = "^4.67.15"
+tox = "^4.67.17"
 ruff = "^0.17.6"
 singer-sdk = { version=">=0.54,<0.55", extras = ["testing"] }
 types-simplejson = "^4.3.0.20261112"
